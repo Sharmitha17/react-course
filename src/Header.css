@@ -1,0 +1,16 @@
+.Header {
+  background-color: #f8f8f8;
+  padding: 10px;
+}
+
+.menuHeader {
+  display: flex;
+  justify-content: center;
+}
+
+.ulHeader {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+}
